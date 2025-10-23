@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#E3F2FD"/>
+  <circle cx="100" cy="100" r="50" fill="#2196F3"/>
+  <text x="100" y="170" text-anchor="middle" font-family="Arial" font-size="16" fill="#1976D2">Placeholder</text>
+</svg>
